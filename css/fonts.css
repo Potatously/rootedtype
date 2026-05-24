@@ -1,0 +1,42 @@
+/* Mattone */
+@font-face {
+    font-family: "Mattone";
+    src: url("../fonts/mattone/mattone-regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Mattone";
+    src: url("../fonts/mattone/mattone-bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Mattone";
+    src: url("../fonts/mattone/mattone-black.woff2") format("woff2");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Plantilla para nuevas fuentes
+@font-face {
+  font-family: "NuevaFuente";
+  src: url("../fonts/nueva-fuente/nueva-fuente-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NuevaFuente";
+  src: url("../fonts/nueva-fuente/nueva-fuente-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+*/
